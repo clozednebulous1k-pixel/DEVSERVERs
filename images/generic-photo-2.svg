@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="fp2_bg" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#180510"/>
+      <stop offset="100%" stop-color="#0c0308"/>
+    </linearGradient>
+    <linearGradient id="fp2_panel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4a0018" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#220008" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#110004" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="fp2_scan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff0033" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#ff3366" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ff0033" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="fp2_lines" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M0 13 H14" stroke="#ff2244" stroke-width="0.5" opacity="0.25"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1200" fill="url(#fp2_bg)"/>
+  <rect x="72" y="180" width="656" height="760" rx="4" fill="url(#fp2_panel)" stroke="#ff2255" stroke-width="2"/>
+  <rect x="72" y="180" width="656" height="760" rx="4" fill="url(#fp2_lines)" opacity="0.6"/>
+  <rect x="110" y="220" width="580" height="220" fill="none" stroke="#ff4466" stroke-width="1.2" opacity="0.9"/>
+  <g stroke="#ff0044" stroke-width="2.5" fill="none" stroke-linecap="square">
+    <path d="M95 205 L125 205 L125 175"/><path d="M705 205 L675 205 L675 175"/>
+    <path d="M95 915 L125 915 L125 945"/><path d="M705 915 L675 915 L675 945"/>
+  </g>
+  <rect x="140" y="280" width="320" height="5" rx="1" fill="#ff5577" opacity="0.95"/>
+  <rect x="140" y="300" width="200" height="4" rx="1" fill="#ff3344" opacity="0.6"/>
+  <g opacity="0.85">
+    <rect x="140" y="360" width="520" height="1" fill="#ff2233"/>
+    <rect x="140" y="378" width="420" height="1" fill="#ff3344" opacity="0.7"/>
+    <rect x="140" y="396" width="480" height="1" fill="#ff2233" opacity="0.5"/>
+  </g>
+  <path d="M140 460 H660 M140 480 H560 M140 500 H620" stroke="#cc0033" stroke-width="1" opacity="0.45"/>
+  <circle cx="620" cy="420" r="36" fill="none" stroke="#ff3366" stroke-width="1.5"/>
+  <path d="M602 420 H638 M620 402 V438" stroke="#ff8899" stroke-width="1"/>
+  <rect x="140" y="520" width="180" height="100" rx="2" fill="#1a0208" stroke="#ff4455" stroke-width="1"/>
+  <rect x="340" y="520" width="320" height="100" rx="2" fill="#120206" stroke="#aa2233" stroke-width="1" opacity="0.9"/>
+  <rect x="72" y="180" width="656" height="760" rx="4" fill="url(#fp2_scan)"/>
+</svg>

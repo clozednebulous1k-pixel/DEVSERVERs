@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="fp1_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140208"/>
+      <stop offset="50%" stop-color="#0a0206"/>
+      <stop offset="100%" stop-color="#050205"/>
+    </linearGradient>
+    <radialGradient id="fp1_core" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ff2244" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#990022" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#220008" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fp1_horizon" x1="50%" y1="100%" x2="50%" y2="60%">
+      <stop offset="0%" stop-color="#ff1144" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ff0040" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="fp1_glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="1200" fill="url(#fp1_bg)"/>
+  <ellipse cx="400" cy="540" rx="420" ry="340" fill="url(#fp1_core)"/>
+  <rect x="0" y="680" width="800" height="520" fill="url(#fp1_horizon)"/>
+  <g stroke="#ff3366" stroke-width="1.2" opacity="0.55" fill="none">
+    <path d="M0 920 L800 920"/>
+    <path d="M0 980 L800 980"/>
+    <path d="M0 1040 L800 1040"/>
+    <path d="M0 1100 L800 1100"/>
+    <path d="M120 920 L400 620 L680 920"/>
+    <path d="M60 980 L400 650 L740 980"/>
+    <path d="M20 1040 L400 710 L780 1040"/>
+    <path d="M200 920 L400 720 L600 920"/>
+    <path d="M280 980 L400 760 L520 980"/>
+  </g>
+  <g stroke="#ff5577" stroke-width="0.9" opacity="0.35" fill="none">
+    <path d="M400 620 V1180"/><path d="M260 920 V1180"/><path d="M540 920 V1180"/><path d="M330 760 V1180"/><path d="M470 760 V1180"/>
+  </g>
+  <circle cx="400" cy="380" r="120" fill="none" stroke="#ff0044" stroke-width="2" opacity="0.7" filter="url(#fp1_glow)"/>
+  <circle cx="400" cy="380" r="72" fill="none" stroke="#ff6688" stroke-width="1.5" opacity="0.85"/>
+  <circle cx="620" cy="200" r="3" fill="#ffccd4"/><circle cx="180" cy="280" r="2.5" fill="#ff8899"/><circle cx="520" cy="140" r="2" fill="#ff5566"/><circle cx="90" cy="520" r="2" fill="#ff3344"/>
+</svg>
